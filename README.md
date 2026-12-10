@@ -44,6 +44,7 @@ Want to add a resource? Open a PR (not an issue). See [CONTRIBUTING.md](CONTRIBU
 
 | Website &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Description                                                                       |
 | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| [Tatany](https://tatany.app/ai-tattoo-generator) | AI tattoo design studio, photo-to-stencil converter, and virtual placement preview tool. |
 | [v0](https://v0.dev/)                                                                                     | Generate UI with shadcn/ui from simple text prompts and images                    |
 | [Magic Patterns](https://www.magicpatterns.com/)                                                          | Iterate on components & designs in our AI-native editor. Export to React or Figma |
 
