@@ -46,6 +46,7 @@ Want to add a resource? Open a PR (not an issue). See [CONTRIBUTING.md](CONTRIBU
 | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | [v0](https://v0.dev/)                                                                                     | Generate UI with shadcn/ui from simple text prompts and images                    |
 | [Magic Patterns](https://www.magicpatterns.com/)                                                          | Iterate on components & designs in our AI-native editor. Export to React or Figma |
+| [Spritemo](https://spritemo.com/)                                                                         | AI 2D game sprite sheet & 2.5D normal map generator with transparent RGBA export for Unity and Godot |
 
 ## Design Inspiration & Resources
 
