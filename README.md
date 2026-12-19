@@ -106,6 +106,7 @@ Want to add a resource? Open a PR (not an issue). See [CONTRIBUTING.md](CONTRIBU
 
 | Tool &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Description                                                                                                                   |
 | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| [BabaPic](https://www.babapic.cc) | Batch image compressor and converter for Mac; free for 30 images per day, with a $19 one-time Pro license. |
 | [Free Image Merger](https://freeimagemerger.com/) | Merge 2–20 images side by side, in a grid, or freestyle — 100% free, browser-based, no uploads. |
 | [ImgSplit](https://imgsplit.com/) | In-browser image toolkit for splitting, grids, compression, watermarks, and local background removal — no uploads. |
 | [Figma](https://www.figma.com/)                                                                        | A collaborative design tool for creating user interfaces and prototypes                                                       |
