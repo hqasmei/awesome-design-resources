@@ -136,7 +136,7 @@ Want to add a resource? Open a PR (not an issue). See [CONTRIBUTING.md](CONTRIBU
 | [SVGicons](https://svgicons.com/) | Search and copy SVG icons from open-source icon sets. |
 | [DESIGN:OS](https://github.com/jangtrinh/design-os) | Free design CLI for AI coding agents: you describe a UI in plain words, it outputs web or SwiftUI code and checks spacing, type scale and contrast. |
 
-## Design Podcasts
+| [PixelArtHive](https://pixelarthive.com/) | Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally. |\n\n## Design Podcasts
 
 | Podcast &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Description                                                                                          |
 | --------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
