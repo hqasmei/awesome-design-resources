@@ -133,6 +133,7 @@ Want to add a resource? Open a PR (not an issue). See [CONTRIBUTING.md](CONTRIBU
 | [ArtboardLab](https://artboardlab.com/tools/ai-viewer/) | Open Adobe Illustrator .ai files without Illustrator and export artboards to SVG, PNG, or PDF. Runs in the browser; the file is never uploaded. No signup. |
 | [ToolKnit CSV Chart Maker](https://toolknit.com/tools/chart-maker.html) | Turn CSV data into styled charts in the browser, with editable labels, monochrome themes and PNG or interactive HTML export. |
 | [Responsive Tool](https://responsivetool.com/) | Preview a URL across real device viewport sizes side by side — phone, tablet, desktop, or a custom width — to check a layout before shipping it. No signup. |
+| [AppScreenshots](https://appscreenshots.net/) | Browser-based app store screenshot generator for iOS and Android — device mockups, custom captions and PNG export at the exact store sizes. Free plan, no signup needed. |
 | [SVGicons](https://svgicons.com/) | Search and copy SVG icons from open-source icon sets. |
 | [DESIGN:OS](https://github.com/jangtrinh/design-os) | Free design CLI for AI coding agents: you describe a UI in plain words, it outputs web or SwiftUI code and checks spacing, type scale and contrast. |
 
