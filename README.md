@@ -119,6 +119,7 @@ Want to add a resource? Open a PR (not an issue). See [CONTRIBUTING.md](CONTRIBU
 | [Fffuel](https://www.fffuel.co/)                                                                       | A collection of color tools and free SVG generators for gradients, patterns, textures, shapes & backgrounds                   |
 | [Gradients Studio](https://www.gradients.studio/) | Grainy mesh gradient backgrounds with pixel and dither finishes, exported at 4K with no watermark. First download needs no account |
 | [Rhapsody Color](https://rhapsodycolor.com/) | Explore any color with perceptually-even tonal ramps, WCAG contrast checks, and print-safety |
+| [Hex Code Finder from Image](https://z-ax.com/hexcolor/hex-code-finder-from-image/) | Upload a photo or screenshot and click any pixel to get its HEX, RGB and HSL code. Runs in the browser, the image is never uploaded. No signup |
 | [Nutilz Clip-path Generator](https://nutilz.com/clip-path-generator)                                   | Free browser-based CSS clip-path generator — drag handles to create polygon shapes, copy production-ready CSS. No signup      |
 | [Tessera](https://tgajwani4-a11y.github.io/tessera-patterns-site/) | Seamless, tileable generative pattern packs (PNG, 3000x3000px) for packaging, fabric, and web backgrounds |
 | [Trending Color Palettes](https://coolors.co/palettes/trending)                                        | Crie a paleta perfeita ou inspire-se com milhares de belos esquemas de cores                                                  |
