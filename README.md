@@ -135,6 +135,7 @@ Want to add a resource? Open a PR (not an issue). See [CONTRIBUTING.md](CONTRIBU
 | [Responsive Tool](https://responsivetool.com/) | Preview a URL across real device viewport sizes side by side — phone, tablet, desktop, or a custom width — to check a layout before shipping it. No signup. |
 | [SVGicons](https://svgicons.com/) | Search and copy SVG icons from open-source icon sets. |
 | [DESIGN:OS](https://github.com/jangtrinh/design-os) | Free design CLI for AI coding agents: you describe a UI in plain words, it outputs web or SwiftUI code and checks spacing, type scale and contrast. |
+| [PicForge Social Media Image Sizes](https://getpicforge.com/social-media-image-sizes/?utm_source=github) | 24 social placements labeled official vs consensus, with in-browser batch export of up to 12 cropped sizes as a ZIP; no sign-up, no upload. |
 
 ## Design Podcasts
 
